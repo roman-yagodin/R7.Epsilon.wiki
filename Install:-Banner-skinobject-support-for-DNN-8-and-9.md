@@ -1,4 +1,4 @@
-# Banner skinobject support for DNN 8 and 9
+# Install: Banner skinobject support for DNN 8 and 9
 
 The skin currently uses `~/admin/Skins/banner.ascx` skinobject, which was removed from DNN install since version v8.0.0. Moreover, during upgrade from DNN 7 to DNN 8/9, the *Vendors* and *Banners* modules will be removed, so remaining banner skinobject will stop working as it cannot reference required things (namely, `BannerController` class) anymore.
 
