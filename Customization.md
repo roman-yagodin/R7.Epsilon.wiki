@@ -5,7 +5,9 @@ But there are other ways. Below I'll try to explain available customization opti
 
 ## AGPL compliance
 
-If you customize *R7.Epsilon* beyond configuration and language resources, please provide link to the source code with list of modifications (e.g. link to the GitHub repository) for the users of your websites. The simplest way to do it is to edit the `SkinCopyright.Text` resource content in the `Skins/App_LocalResources/SharedResources.resx` file. This will ensure that your customized skin is AGPL-compliant.
+If you customize *R7.Epsilon* beyond configuration and language resources, please provide link to the source code (e.g. link to the GitHub repository) for the users of your websites. The simplest way to do it is to edit the `SkinCopyright.Text` resource content in the `Skins/App_LocalResources/SharedResources.resx` file. This will ensure that your customized skin is AGPL-compliant.
+
+See [this TL;DR entry](https://tldrlegal.com/license/gnu-affero-general-public-license-v3-(agpl-3.0)) about AGPL license.
 
 ## Portal-level config
 
