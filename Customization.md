@@ -3,6 +3,10 @@
 The better way to start with skin customization is to fork a *R7.Epsilon* repository and then make changes in a fork.
 But there are other ways. Below I'll try to explain available customization options and "extension points".
 
+## AGPL compliance
+
+If you customize *R7.Epsilon* beyond configuration and language resources, please provide link to the source code with list of modifications (e.g. link to the GitHub repository) for the users of your websites. The simplest way to do it is to edit the `SkinCopyright.Text` resource string. This will ensure that your customized skin is AGPL-compliant.
+
 ## Portal-level config
 
 Unlike many other skin, *R7.Epsilon* could be configured per portal. 
