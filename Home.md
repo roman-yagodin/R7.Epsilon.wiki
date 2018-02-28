@@ -1,3 +1,4 @@
 Welcome to the R7.Epsilon wiki!
 
-[[Customization]]
+- [[Install:-Banner-skinobject-support-for-DNN-8-and-9]]
+- [[Customization]]
