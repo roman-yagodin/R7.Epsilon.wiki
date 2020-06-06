@@ -26,7 +26,7 @@ menu-url-type | 0                        | Type of URLs used in menus. 0 - defau
 
 If you choose to use short menu URLs of type 2, in some cases  it would be useful 
 to adjust *Host &gt; Advanced &gt; Friendly URL Settings* rule for `[^?]*/TabId?(\d+)(.*)`
-by replacing `~/Default.aspx?TabID=$1$2` with `~/LinkClick.aspx?link=$1$2`.
+by replacing `~/Default.aspx?TabID=$1$2` with `~/LinkClick.aspx?link=$1`.
 
 Note that the `Default.aspx` rule will produce 301 redirects - which is faster, but may cause problems with browser history if page URL changes.
 And the `LinkClick.aspx` rule will produce 302 redirects - which is slower, but more reliable in case of page URL changes.
